@@ -1,0 +1,26 @@
+# Real-Time User Presence Monitoring for Cloud Data Security
+
+Final year capstone project (Kalasalingam Academy of Research and Education, 2026).
+
+A web app that continuously verifies the user's face through a webcam during an
+active session. If the user is absent, mismatched, or another face appears, the
+session locks and OTP re-authentication is required.
+
+## Features
+- Login with face registration and verification
+- Periodic face checks during the session
+- Automatic session lock on absence, mismatch, or multiple faces
+- OTP-based re-authentication
+- Time-limited signed URLs for cloud files (Supabase Storage)
+
+## Tech Stack
+Python, Flask, OpenCV (Haar Cascade, LBPH), NumPy, SQLite, Supabase Storage,
+HTML, CSS, JavaScript
+
+## Run Locally
+1. Install dependencies: pip install -r requirements.txt
+2. Add your own keys in a .env file (not included)
+3. Run: python app.py
+
+## Team
+Jerish J, Radhakrishnan T, Suruthi S, Abishek P
